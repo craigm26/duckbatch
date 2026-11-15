@@ -17,9 +17,6 @@ moving. The brain never sees any of it.
 
 Modes:
 - `wander`: the W0 brain and runner exactly as shipped on feat/wander-w0.
-- `wander-mount`: the same brain, with the floor geometry taken from where robotd's own kinematics
-  put the depth sensor (`robot.state` frames.tof) instead of senses.py's level head at 0.21 m. A
-  diagnostic, not the shipped brain; see w1-results.md.
 - `straight`: walks straight ahead at the wander speed and never turns. The coverage baseline.
 - `nothing`: zero twist every tick. The floor.
 
@@ -55,7 +52,6 @@ import session_log  # noqa: E402
 import sim_rooms  # noqa: E402
 from brain import Command  # noqa: E402
 from runner import TICK_HZ, Runner  # noqa: E402
-from senses import LiveSenses  # noqa: E402
 
 HOME = Path.home()
 SCRATCH = Path(os.environ.get("W1_SCRATCH", HOME / "scratch/wander-w1"))
@@ -70,11 +66,11 @@ BODY_PORT = 7801
 TRAIN = (1, 2, 3)
 HOLDOUT = (101, 102)
 FAST = 0.3                # m/s: above the sim walker's dead band (see w1-results.md)
-SECONDS = {"wander-0.12": 45, "wander": 50, "wander-mount": 50, "straight": 30, "nothing": 30}
-SPEED = {"wander-0.12": 0.12, "wander": FAST, "wander-mount": FAST, "straight": FAST, "nothing": FAST}
-SEEDS = {"wander-0.12": (1, 101), "wander": TRAIN + HOLDOUT, "wander-mount": TRAIN + HOLDOUT,
+SECONDS = {"wander-0.12": 45, "wander": 50, "straight": 30, "nothing": 30}
+SPEED = {"wander-0.12": 0.12, "wander": FAST, "straight": FAST, "nothing": FAST}
+SEEDS = {"wander-0.12": (1, 101), "wander": TRAIN + HOLDOUT,
          "straight": TRAIN + HOLDOUT, "nothing": (1, 101)}
-MODES = ("wander-0.12", "wander", "wander-mount", "straight", "nothing")
+MODES = ("wander-0.12", "wander", "straight", "nothing")
 
 TILT_FALL = -0.7          # gravity z in the trunk frame above this: tilted past 45 degrees, fallen
 MOVING_MPS = 0.03         # ground-truth speed over half a second above this counts as moving
@@ -211,7 +207,7 @@ class LaneView:
         return self.lane.latest_of(method)
 
 
-# -- the baselines and the mount variant -------------------------------------------------------------
+# -- the baselines -------------------------------------------------------------------------------
 class Fixed:
     """A brain that always says the same thing: `straight` walks, `nothing` stands."""
 
@@ -229,31 +225,6 @@ class Fixed:
         if s.fallen:
             return Command(state="Fallen")
         return Command(twist=(self.vx, 0.0, 0.0), state=self.state)
-
-
-def quat_pitch(q: list[float]) -> float:
-    """Pitch (rad, positive nose down) of a w, x, y, z quaternion."""
-    w, x, y, z = q
-    return math.asin(max(-1.0, min(1.0, 2 * (w * y - z * x))))
-
-
-class MountSenses(LiveSenses):
-    """LiveSenses whose pitch is the sensor's actual pitch from robot.state, not the head command.
-
-    The runner sets `pitch` once at the top of every tick; that is when the latest measured pitch
-    is taken, so one tick reads one pitch throughout and the log's `pitch` is the one it used."""
-
-    lane: SimLane | None = None
-
-    @property
-    def pitch(self) -> float:  # type: ignore[override]
-        return self._pitch
-
-    @pitch.setter
-    def pitch(self, value: float) -> None:
-        st, _ = self.lane.latest_of("robot.state") if self.lane else (None, None)
-        tof = ((st or {}).get("frames") or {}).get("tof")
-        self._pitch = quat_pitch(tof["quat"]) if tof else value
 
 
 # -- ground truth from the body server ----------------------------------------------------------------
@@ -348,7 +319,6 @@ def run_session(room: str, mode: str, seed: int, seconds: float, simlog: Path) -
 
     lane = SimLane(STATE / "duck-a.sock", STATE / "duck-a-tof.sock")
     obs = Observer()
-    head_z_default = senses_mod.HEAD_Z_M
     logf = (LOGS / f"{name}.jsonl").open("w")
     try:
         writer = session_log.Writer(logf)
@@ -357,25 +327,10 @@ def run_session(room: str, mode: str, seed: int, seconds: float, simlog: Path) -
                    started_utc=rec["utc"])
         if mode in ("straight", "nothing"):
             r.brain = Fixed(mode, seed, 0.45 if mode == "straight" else 0.0)
-        if mode == "wander-mount":
-            ms = MountSenses()
-            ms.lane = lane
-            r.senses = ms
         status = r.start(limit_s=seconds + 5, thread=False)
         if status != "running":
             rec["error"] = f"runner did not start: {status}"
             return rec
-        if mode == "wander-mount":
-            # Wait for a state with the sensor's frame, then set the floor height from it.
-            for _ in range(40):
-                st, _ = lane.latest_of("robot.state")
-                if st and (st.get("frames") or {}).get("tof"):
-                    break
-                time.sleep(0.1)
-            st, _ = lane.latest_of("robot.state")
-            senses_mod.HEAD_Z_M = float(st["odom"]["position"][2]) + float(st["frames"]["tof"]["pos"][2])
-            rec["head_z"] = senses_mod.HEAD_Z_M          # exact: replay needs the same float
-            rec["mount_pitch_deg"] = round(math.degrees(quat_pitch(st["frames"]["tof"]["quat"])), 1)
         obs.start()
         period = 1.0 / TICK_HZ
         t0 = time.monotonic()
@@ -400,7 +355,6 @@ def run_session(room: str, mode: str, seed: int, seconds: float, simlog: Path) -
         obs.stop()
         lane.close()
         logf.close()
-        senses_mod.HEAD_Z_M = head_z_default
 
     s = r.status
     rec.update(elapsed_s=round(elapsed, 1), ticks=s.ticks, walking_s=round(s.walking_ticks / TICK_HZ, 1),

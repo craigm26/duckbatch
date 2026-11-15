@@ -39,6 +39,8 @@ from walking, and both need a decision before W1 means anything (see "For Craig"
   - `wander-mount`: `wander` with the floor geometry taken from where robotd's own kinematics put
     the depth sensor (robot.state `frames.tof`: about 0.23 m up, about 14 degrees nose down at a
     zero head pose) instead of senses.py's level sensor at 0.21 m. A diagnostic, not the shipped brain.
+    This mode has since been removed from `w1.py`: W0 (#25) now reads the mount from robot.state
+    itself, so the shipped brain does what this diagnostic did. Its rows below are kept as history.
   - `straight`: 0.3 m/s straight ahead, never turns. The coverage baseline the plan names.
   - `nothing`: zero twist every tick. The floor.
   - **No oracle.** Wander has no goal to reach, so there is no scripted expert to be the ceiling.
