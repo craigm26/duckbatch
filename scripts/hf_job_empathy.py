@@ -133,11 +133,11 @@ def main() -> None:
         print("[hf-job-empathy] dry run: nothing submitted")
         return
 
-    token = os.environ.get("HF_TOKEN", "")
-    if not token:
-        raise SystemExit("HF_TOKEN is not set: authenticate via `hf auth login` or set HF_TOKEN.")
+    from huggingface_hub import HfApi, get_token
 
-    from huggingface_hub import HfApi
+    token = os.environ.get("HF_TOKEN") or get_token() or ""
+    if not token:
+        raise SystemExit("HF_TOKEN is not set and no cached `hf auth` token was found.")
 
     api = HfApi(token=token)
     job = api.run_job(
