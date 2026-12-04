@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-04",
+  "policy": "alpha_walking.onnx",
+  "plant": "ac_scene.mjb + ac_plant.mjs (BAM m6 friction + 15-30ms delay)",
+  "emotions_dir": "/home/craigm26/src/upstream/microduck/robotd/emotions",
+  "emotion_count": 13,
+  "solo": [
+    {
+      "emotion": "angry",
+      "duration_s": 2.5,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.1
+    },
+    {
+      "emotion": "curious",
+      "duration_s": 2.9,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.1
+    },
+    {
+      "emotion": "defiant",
+      "duration_s": 2.1,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.3,
+      "max_gyro_rads": 0.1
+    },
+    {
+      "emotion": "devastated",
+      "duration_s": 8.5,
+      "has_sit": true,
+      "fell": false,
+      "max_tilt_deg": 3.5,
+      "min_z_mm": 116.5,
+      "max_gyro_rads": 0.12
+    },
+    {
+      "emotion": "excited",
+      "duration_s": 3.3,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.3,
+      "max_gyro_rads": 0.08
+    },
+    {
+      "emotion": "impatient",
+      "duration_s": 2.5,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.07
+    },
+    {
+      "emotion": "laugh",
+      "duration_s": 2.9,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.3,
+      "max_gyro_rads": 0.06
+    },
+    {
+      "emotion": "mmh",
+      "duration_s": 1.9,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 1,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.06
+    },
+    {
+      "emotion": "mock",
+      "duration_s": 2.5,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.3,
+      "max_gyro_rads": 0.09
+    },
+    {
+      "emotion": "no",
+      "duration_s": 1.7,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.07
+    },
+    {
+      "emotion": "sad",
+      "duration_s": 7.5,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 1.7,
+      "min_z_mm": 116.5,
+      "max_gyro_rads": 0.09
+    },
+    {
+      "emotion": "yes",
+      "duration_s": 1.4,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 1,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.08
+    },
+    {
+      "emotion": "yes_fast",
+      "duration_s": 1.4,
+      "has_sit": false,
+      "fell": false,
+      "max_tilt_deg": 0.9,
+      "min_z_mm": 116.4,
+      "max_gyro_rads": 0.08
+    }
+  ],
+  "interruptions_hard_cut": {
+    "blend_seconds": 0,
+    "transitions": 50,
+    "falls": 0,
+    "pass_rate": 1,
+    "max_tilt_deg": 1.9,
+    "min_z_mm": 116.3,
+    "cut_gyro_p50_rads": 0.07,
+    "cut_gyro_p95_rads": 0.14,
+    "failed_transitions": []
+  },
+  "interruptions_smooth_blend": {
+    "blend_seconds": 0.6,
+    "transitions": 50,
+    "falls": 0,
+    "pass_rate": 1,
+    "max_tilt_deg": 2,
+    "min_z_mm": 116.3,
+    "cut_gyro_p50_rads": 0.06,
+    "cut_gyro_p95_rads": 0.09,
+    "failed_transitions": []
+  }
+}

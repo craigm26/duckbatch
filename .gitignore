@@ -11,3 +11,10 @@ records/*/hub/
 records/community-feedback/
 build/
 records/*/train/
+records/*/model/*.safetensors
+records/*/model/*.onnx
+records/*/model/tokenizer.json
+records/*/model/tokenizer_config.json
+records/*/model/special_tokens_map.json
+records/*/model/config.json
+records/*/model/vocab.txt

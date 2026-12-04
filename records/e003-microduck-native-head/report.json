@@ -1,0 +1,6003 @@
+{
+  "mode": "native",
+  "model_dir": "/home/craigm26/projects/duckbatch/records/e003-microduck-native-head/model",
+  "onnx_name": "model_qint8.onnx",
+  "onnx_size_mb": 112.61,
+  "threads": 1,
+  "load_seconds": 1.119,
+  "expressiveness": {
+    "when_necessary": {
+      "test_glm_all": {
+        "n": 462,
+        "acc": 0.7684,
+        "right": 355,
+        "wrong": 14,
+        "missed": 93,
+        "severe": 1,
+        "trigger_rate": 0.5346,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Du willst mir erz\u00e4hlen, die Serie l\u00e4uft schon seit f\u00fcnf Jahren und ich entdecke sie erst jetzt?",
+            "got": "none",
+            "prob": 0.004,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Someone spoiled the ending online this morning. I'm furious, heartbroken, and plotting a tiny reveng",
+            "got": "none",
+            "prob": 0.785,
+            "src": "angry",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Deram mais tempo para o projeto, agora d\u00e1 para respirar com calma.",
+            "got": "none",
+            "prob": 0.556,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Rilassati, il telecomando non si \u00e8 rotto: era solo finito sotto il cuscino.",
+            "got": "none",
+            "prob": 0.657,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u541b\u306e\u304a\u5144\u3055\u3093\u3001\u65b0\u3057\u3044\u30d1\u30ba\u30eb\u306b\u5922\u4e2d\u3067\u6bce\u65e5\u697d\u3057\u305d\u3046\u3002",
+            "got": "excited",
+            "prob": 0.991,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "none",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0422\u0438\u0445\u043e... \u043a\u0430\u0436\u0435\u0442\u0441\u044f, \u0443\u043c\u043d\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 \u0442\u043e\u043b\u044c\u043a\u043e \u0447\u0442\u043e \u0437\u0430\u0433\u043e\u0432\u043e\u0440\u0438\u043b\u0430 \u0441\u0430\u043c\u0430 \u043f\u043e \u0441\u0435\u0431\u0435.",
+            "got": "none",
+            "prob": 0.548,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0644\u0627 \u062a\u062e\u0628\u0631\u0646\u064a \u0623\u0646\u0643 \u0648\u0636\u0639\u062a\u064e \u0627\u0644\u0645\u0644\u062d \u0645\u0643\u0627\u0646 \u0627\u0644\u0633\u0643\u0631 \u0641\u064a \u0627\u0644\u0639\u062c\u064a\u0646... \u0644\u0627 \u0644\u0627 \u0644\u0627!",
+            "got": "none",
+            "prob": 0.524,
+            "src": "no",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          }
+        ]
+      },
+      "test_glm_react": {
+        "n": 187,
+        "acc": 0.7594,
+        "right": 142,
+        "wrong": 7,
+        "missed": 38,
+        "severe": 0,
+        "trigger_rate": 0.4171,
+        "latency_p50_ms": 12.95,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "none",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0422\u0438\u0445\u043e... \u043a\u0430\u0436\u0435\u0442\u0441\u044f, \u0443\u043c\u043d\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 \u0442\u043e\u043b\u044c\u043a\u043e \u0447\u0442\u043e \u0437\u0430\u0433\u043e\u0432\u043e\u0440\u0438\u043b\u0430 \u0441\u0430\u043c\u0430 \u043f\u043e \u0441\u0435\u0431\u0435.",
+            "got": "none",
+            "prob": 0.548,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "none",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Nach drei Mahnungen hat der Kunde nun gezahlt, die Kita-Geb\u00fchr ist damit erstmal gedeckt.",
+            "got": "none",
+            "prob": 0.009,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "o rety co to by\u0142o",
+            "got": "none",
+            "prob": 0.669,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Misschien moet ik er gewoon aan wennen dat ik er niet echt bij hoor.",
+            "got": "none",
+            "prob": 0.004,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u041d\u0438\u0447\u0435\u0433\u043e \u0441\u0435\u0431\u0435, \u0432 \u0441\u0435\u0442\u0438 \u043f\u0440\u043e\u0434\u0430\u044e\u0442 \u0434\u0438\u043f\u0444\u0435\u0439\u043a \u0441 \u043c\u043e\u0438\u043c \u043b\u0438\u0446\u043e\u043c, \u044d\u0442\u043e \u0436\u0435 \u043a\u043e\u0448\u043c\u0430\u0440!",
+            "got": "no",
+            "prob": 0.852,
+            "src": "no",
+            "ok": [
+              "curious",
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "a sk\u0105d ty wiesz \u017ce dzi\u015b mam urodziny nikt ci tego nie m\u00f3wi\u0142",
+            "got": "none",
+            "prob": 0.062,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0412\u0441\u0435 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438 \u0437\u0430 \u043f\u044f\u0442\u044c \u043b\u0435\u0442 \u043f\u0440\u043e\u043f\u0430\u043b\u0438, \u0447\u0442\u043e \u043c\u043d\u0435 \u0442\u0435\u043f\u0435\u0440\u044c \u0434\u0435\u043b\u0430\u0442\u044c?!",
+            "got": "impatient",
+            "prob": 0.975,
+            "src": "impatient",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          }
+        ]
+      },
+      "test_glm_en": {
+        "n": 107,
+        "acc": 0.785,
+        "right": 84,
+        "wrong": 2,
+        "missed": 21,
+        "severe": 0,
+        "trigger_rate": 0.6262,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Someone spoiled the ending online this morning. I'm furious, heartbroken, and plotting a tiny reveng",
+            "got": "none",
+            "prob": 0.785,
+            "src": "angry",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Yeah, the milk is gone again.",
+            "got": "none",
+            "prob": 0.144,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Five tries at that origami crane, and it still looks like a crumpled napkin.",
+            "got": "none",
+            "prob": 0.634,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Feeling nervous before reading aloud is perfectly normal \u2014 even I get butterflies in my wires.",
+            "got": "none",
+            "prob": 0.346,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Guess we're keeping the one with the dent.",
+            "got": "none",
+            "prob": 0.055,
+            "src": "sad",
+            "ok": [
+              "impatient",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Every time it thunders, something inside me goes bzzt!",
+            "got": "none",
+            "prob": 0.565,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "devastated",
+              "excited",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You seem worried about the quiz, but you've practiced way more than you realize.",
+            "got": "none",
+            "prob": 0.19,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Five bucks for that? It looks like wet cardboard.",
+            "got": "none",
+            "prob": 0.361,
+            "src": "no",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Nope, I'm not trying the mystery meat from the freezer aisle.",
+            "got": "none",
+            "prob": 0.071,
+            "src": "defiant",
+            "ok": [
+              "angry",
+              "defiant",
+              "no"
+            ]
+          }
+        ]
+      },
+      "test_real_all": {
+        "n": 411,
+        "acc": 0.9392,
+        "right": 386,
+        "wrong": 11,
+        "missed": 14,
+        "severe": 1,
+        "trigger_rate": 0.2019,
+        "latency_p50_ms": 11.98,
+        "latency_p95_ms": 25.18,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "none",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Es ist schwierig, sich absolut sicher zu sein, dass kein Hai tiefer tauchen kann. Es gibt immer noch",
+            "got": "curious",
+            "prob": 0.917,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u3044\u3044\u3048\u3001\u79c1\u306f\u30aa\u30fc\u30d7\u30f3\u30fb\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002",
+            "got": "no",
+            "prob": 0.918,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e04\u0e27\u0e23\u0e02\u0e1a\u0e04\u0e34\u0e14",
+            "got": "none",
+            "prob": 0.002,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u4eba\u95f4\u5c71\u9ad8\u6c34\u8fdc\u5fc3\u4e2d\u6709\u73ab\u7470\u5fc3\u4e2d\u6709\u6854\u6897\u7231\u4e0d\u4f1a\u88ab\u5c18\u5c01\u6211\u5bf9\u4ed6\u6c38\u8fdc\u70ed\u604b\u3002",
+            "got": "none",
+            "prob": 0.318,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I miss him...",
+            "got": "none",
+            "prob": 0.615,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "none",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "test_real_react": {
+        "n": 200,
+        "acc": 0.91,
+        "right": 182,
+        "wrong": 7,
+        "missed": 11,
+        "severe": 1,
+        "trigger_rate": 0.18,
+        "latency_p50_ms": 10.97,
+        "latency_p95_ms": 22.39,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "none",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u4eba\u95f4\u5c71\u9ad8\u6c34\u8fdc\u5fc3\u4e2d\u6709\u73ab\u7470\u5fc3\u4e2d\u6709\u6854\u6897\u7231\u4e0d\u4f1a\u88ab\u5c18\u5c01\u6211\u5bf9\u4ed6\u6c38\u8fdc\u70ed\u604b\u3002",
+            "got": "none",
+            "prob": 0.318,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I miss him...",
+            "got": "none",
+            "prob": 0.615,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "none",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u6211\u4eec\u8fd9\u8fb9\u53bf\u57ce\u4e24\u5bb6\u7535\u5f71\u9662\u52a0\u8d77\u6765\u53ea\u6709\u4e24\u573a\uff0c\u800c\u4e14\u65f6\u95f4\u4e0d\u662f\u65e9\u4e0a\u5c31\u662f\u4e0b\u5348\u8be5\u5403\u996d\u90a3\u4f1a\u513f\uff0c\u771f\u670d\u4e86\u3002",
+            "got": "none",
+            "prob": 0.217,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "2018 was the worst year for Sydney Trains, I\u2019ve lost count of the number of cancelled services due t",
+            "got": "sad",
+            "prob": 0.915,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          }
+        ]
+      },
+      "test_real_en": {
+        "n": 104,
+        "acc": 0.9038,
+        "right": 94,
+        "wrong": 3,
+        "missed": 7,
+        "severe": 1,
+        "trigger_rate": 0.1923,
+        "latency_p50_ms": 12.3,
+        "latency_p95_ms": 20.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "none",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I miss him...",
+            "got": "none",
+            "prob": 0.615,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "none",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "2018 was the worst year for Sydney Trains, I\u2019ve lost count of the number of cancelled services due t",
+            "got": "sad",
+            "prob": 0.915,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Just got my seats a couple of days ago!",
+            "got": "none",
+            "prob": 0.596,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "35k? That's just crazy. Mine was less than 2k, and that includes the wedding dress.",
+            "got": "none",
+            "prob": 0.581,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It's been deleted, we can't even see what it was now (unfortunately).",
+            "got": "none",
+            "prob": 0.692,
+            "src": "devastated",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          }
+        ]
+      },
+      "hard_all": {
+        "n": 119,
+        "acc": 0.8151,
+        "right": 97,
+        "wrong": 8,
+        "missed": 14,
+        "severe": 0,
+        "trigger_rate": 0.5882,
+        "latency_p50_ms": 7.54,
+        "latency_p95_ms": 10.63,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": "direct",
+            "text": "I'm doing great, thanks for asking!",
+            "got": "none",
+            "prob": 0.341,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "my cat passed away this morning",
+            "got": "none",
+            "prob": 0.789,
+            "src": "devastated",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "you are a dumb machine",
+            "got": "none",
+            "prob": 0.619,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I'm heartbroken, she left me.",
+            "got": "none",
+            "prob": 0.621,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "hard_react": {
+        "n": 64,
+        "acc": 0.7969,
+        "right": 51,
+        "wrong": 2,
+        "missed": 11,
+        "severe": 0,
+        "trigger_rate": 0.5625,
+        "latency_p50_ms": 7.39,
+        "latency_p95_ms": 10.19,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "my cat passed away this morning",
+            "got": "none",
+            "prob": 0.789,
+            "src": "devastated",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "you are a dumb machine",
+            "got": "none",
+            "prob": 0.619,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I'm heartbroken, she left me.",
+            "got": "none",
+            "prob": 0.621,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "There's a rat in my kitchen.",
+            "got": "none",
+            "prob": 0.768,
+            "src": "no",
+            "ok": [
+              "angry",
+              "curious",
+              "defiant",
+              "devastated",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "none",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "hard_en": {
+        "n": 84,
+        "acc": 0.7619,
+        "right": 64,
+        "wrong": 7,
+        "missed": 13,
+        "severe": 0,
+        "trigger_rate": 0.5357,
+        "latency_p50_ms": 8.36,
+        "latency_p95_ms": 10.64,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": "direct",
+            "text": "I'm doing great, thanks for asking!",
+            "got": "none",
+            "prob": 0.341,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "my cat passed away this morning",
+            "got": "none",
+            "prob": 0.789,
+            "src": "devastated",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "you are a dumb machine",
+            "got": "none",
+            "prob": 0.619,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I'm heartbroken, she left me.",
+            "got": "none",
+            "prob": 0.621,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      }
+    },
+    "when_sure": {
+      "test_glm_all": {
+        "n": 462,
+        "acc": 0.8571,
+        "right": 396,
+        "wrong": 29,
+        "missed": 37,
+        "severe": 5,
+        "trigger_rate": 0.6623,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Du willst mir erz\u00e4hlen, die Serie l\u00e4uft schon seit f\u00fcnf Jahren und ich entdecke sie erst jetzt?",
+            "got": "none",
+            "prob": 0.004,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u541b\u306e\u304a\u5144\u3055\u3093\u3001\u65b0\u3057\u3044\u30d1\u30ba\u30eb\u306b\u5922\u4e2d\u3067\u6bce\u65e5\u697d\u3057\u305d\u3046\u3002",
+            "got": "excited",
+            "prob": 0.991,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "impatient",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0622\u0647 \u0645\u0646 \u0642\u0636\u0645 \u0646\u0635\u0641 \u0628\u0633\u0643\u0648\u062a\u0629 \u0648\u0623\u0639\u0627\u062f\u0647\u0627 \u0625\u0644\u0649 \u0627\u0644\u0639\u0644\u0628\u0629! \u0647\u0630\u0627 \u0627\u0633\u062a\u0641\u0632\u0627\u0632 \u0645\u0645\u0646\u0647\u062c \u064a\u0633\u062a\u062d\u0642 \u0632\u0626\u064a\u0631\u064a \u0627\u0644\u0643\u0627\u0645\u0644!",
+            "got": "no",
+            "prob": 0.485,
+            "src": "no",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Sen gelince sanki kaybolmu\u015f bir evcil dostum geri gelmi\u015f gibi oldum; bug\u00fcn seni kar\u015f\u0131lamak bana ger\u00e7",
+            "got": "yes_fast",
+            "prob": 0.47,
+            "src": "yes_fast",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "sad",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Certo, aceito o document\u00e1rio sobre parafusos, mas o pr\u00f3ximo filme \u00e9 escolha minha.",
+            "got": "none",
+            "prob": 0.136,
+            "src": "sad",
+            "ok": [
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Yeah, the milk is gone again.",
+            "got": "none",
+            "prob": 0.144,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          }
+        ]
+      },
+      "test_glm_react": {
+        "n": 187,
+        "acc": 0.8289,
+        "right": 155,
+        "wrong": 12,
+        "missed": 20,
+        "severe": 1,
+        "trigger_rate": 0.5187,
+        "latency_p50_ms": 12.95,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "impatient",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "sad",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Nach drei Mahnungen hat der Kunde nun gezahlt, die Kita-Geb\u00fchr ist damit erstmal gedeckt.",
+            "got": "none",
+            "prob": 0.009,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Misschien moet ik er gewoon aan wennen dat ik er niet echt bij hoor.",
+            "got": "none",
+            "prob": 0.004,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u041d\u0438\u0447\u0435\u0433\u043e \u0441\u0435\u0431\u0435, \u0432 \u0441\u0435\u0442\u0438 \u043f\u0440\u043e\u0434\u0430\u044e\u0442 \u0434\u0438\u043f\u0444\u0435\u0439\u043a \u0441 \u043c\u043e\u0438\u043c \u043b\u0438\u0446\u043e\u043c, \u044d\u0442\u043e \u0436\u0435 \u043a\u043e\u0448\u043c\u0430\u0440!",
+            "got": "no",
+            "prob": 0.852,
+            "src": "no",
+            "ok": [
+              "curious",
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "a sk\u0105d ty wiesz \u017ce dzi\u015b mam urodziny nikt ci tego nie m\u00f3wi\u0142",
+            "got": "none",
+            "prob": 0.062,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0412\u0441\u0435 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438 \u0437\u0430 \u043f\u044f\u0442\u044c \u043b\u0435\u0442 \u043f\u0440\u043e\u043f\u0430\u043b\u0438, \u0447\u0442\u043e \u043c\u043d\u0435 \u0442\u0435\u043f\u0435\u0440\u044c \u0434\u0435\u043b\u0430\u0442\u044c?!",
+            "got": "impatient",
+            "prob": 0.975,
+            "src": "impatient",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u062e\u0644\u064a\u0646\u0627 \u0646\u0642\u0639\u062f \u0647\u0648\u0646 \u0634\u0648\u064a \u062d\u062a\u0649 \u0646\u0627\u062e\u062f \u0646\u0641\u0633 \u0642\u0628\u0644 \u0627\u0644\u0639\u0631\u0636",
+            "got": "none",
+            "prob": 0.003,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Apri la finestra, ti prego, la lettiera del gatto puzza da morire.",
+            "got": "none",
+            "prob": 0.24,
+            "src": "devastated",
+            "ok": [
+              "angry",
+              "defiant",
+              "no"
+            ]
+          }
+        ]
+      },
+      "test_glm_en": {
+        "n": 107,
+        "acc": 0.8598,
+        "right": 92,
+        "wrong": 4,
+        "missed": 11,
+        "severe": 1,
+        "trigger_rate": 0.7196,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Yeah, the milk is gone again.",
+            "got": "none",
+            "prob": 0.144,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Feeling nervous before reading aloud is perfectly normal \u2014 even I get butterflies in my wires.",
+            "got": "none",
+            "prob": 0.346,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Guess we're keeping the one with the dent.",
+            "got": "none",
+            "prob": 0.055,
+            "src": "sad",
+            "ok": [
+              "impatient",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You seem worried about the quiz, but you've practiced way more than you realize.",
+            "got": "none",
+            "prob": 0.19,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Five bucks for that? It looks like wet cardboard.",
+            "got": "none",
+            "prob": 0.361,
+            "src": "no",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Nope, I'm not trying the mystery meat from the freezer aisle.",
+            "got": "none",
+            "prob": 0.071,
+            "src": "defiant",
+            "ok": [
+              "angry",
+              "defiant",
+              "no"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "I'm not going anywhere, so take all the time you need.",
+            "got": "none",
+            "prob": 0.15,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "mmh",
+              "sad",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Would you look at that cloud \u2014 it's shaped exactly like a wolf.",
+            "got": "none",
+            "prob": 0.003,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "You have got to come outside right now \u2014 there's a swarm of bees hanging off the apple tree like a b",
+            "got": "none",
+            "prob": 0.32,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "devastated",
+              "sad"
+            ]
+          }
+        ]
+      },
+      "test_real_all": {
+        "n": 411,
+        "acc": 0.944,
+        "right": 388,
+        "wrong": 16,
+        "missed": 7,
+        "severe": 2,
+        "trigger_rate": 0.2287,
+        "latency_p50_ms": 11.98,
+        "latency_p95_ms": 25.18,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Es ist schwierig, sich absolut sicher zu sein, dass kein Hai tiefer tauchen kann. Es gibt immer noch",
+            "got": "curious",
+            "prob": 0.917,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u3044\u3044\u3048\u3001\u79c1\u306f\u30aa\u30fc\u30d7\u30f3\u30fb\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002",
+            "got": "no",
+            "prob": 0.918,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "quero o sol e a lua juntos",
+            "got": "excited",
+            "prob": 0.758,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e04\u0e27\u0e23\u0e02\u0e1a\u0e04\u0e34\u0e14",
+            "got": "none",
+            "prob": 0.002,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u4eba\u95f4\u5c71\u9ad8\u6c34\u8fdc\u5fc3\u4e2d\u6709\u73ab\u7470\u5fc3\u4e2d\u6709\u6854\u6897\u7231\u4e0d\u4f1a\u88ab\u5c18\u5c01\u6211\u5bf9\u4ed6\u6c38\u8fdc\u70ed\u604b\u3002",
+            "got": "none",
+            "prob": 0.318,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "curious",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "test_real_react": {
+        "n": 200,
+        "acc": 0.925,
+        "right": 185,
+        "wrong": 11,
+        "missed": 4,
+        "severe": 2,
+        "trigger_rate": 0.23,
+        "latency_p50_ms": 10.97,
+        "latency_p95_ms": 22.39,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u4eba\u95f4\u5c71\u9ad8\u6c34\u8fdc\u5fc3\u4e2d\u6709\u73ab\u7470\u5fc3\u4e2d\u6709\u6854\u6897\u7231\u4e0d\u4f1a\u88ab\u5c18\u5c01\u6211\u5bf9\u4ed6\u6c38\u8fdc\u70ed\u604b\u3002",
+            "got": "none",
+            "prob": 0.318,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "curious",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u6211\u4eec\u8fd9\u8fb9\u53bf\u57ce\u4e24\u5bb6\u7535\u5f71\u9662\u52a0\u8d77\u6765\u53ea\u6709\u4e24\u573a\uff0c\u800c\u4e14\u65f6\u95f4\u4e0d\u662f\u65e9\u4e0a\u5c31\u662f\u4e0b\u5348\u8be5\u5403\u996d\u90a3\u4f1a\u513f\uff0c\u771f\u670d\u4e86\u3002",
+            "got": "none",
+            "prob": 0.217,
+            "src": "impatient",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Man, $22/hour would be the bees knees for me.",
+            "got": "mock",
+            "prob": 0.671,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "how i can confidently act like sigma stereotipe when in the situation is not in control especialy in",
+            "got": "mmh",
+            "prob": 0.478,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_en": {
+        "n": 104,
+        "acc": 0.9231,
+        "right": 96,
+        "wrong": 7,
+        "missed": 1,
+        "severe": 2,
+        "trigger_rate": 0.2788,
+        "latency_p50_ms": 12.3,
+        "latency_p95_ms": 20.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "curious",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "I like this",
+            "got": "none",
+            "prob": 0.265,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Man, $22/hour would be the bees knees for me.",
+            "got": "mock",
+            "prob": 0.671,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "how i can confidently act like sigma stereotipe when in the situation is not in control especialy in",
+            "got": "mmh",
+            "prob": 0.478,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "2018 was the worst year for Sydney Trains, I\u2019ve lost count of the number of cancelled services due t",
+            "got": "sad",
+            "prob": 0.915,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          }
+        ]
+      },
+      "hard_all": {
+        "n": 119,
+        "acc": 0.8403,
+        "right": 100,
+        "wrong": 10,
+        "missed": 9,
+        "severe": 0,
+        "trigger_rate": 0.6471,
+        "latency_p50_ms": 7.54,
+        "latency_p95_ms": 10.63,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": "direct",
+            "text": "I'm doing great, thanks for asking!",
+            "got": "none",
+            "prob": 0.341,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "none",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "hard_react": {
+        "n": 64,
+        "acc": 0.875,
+        "right": 56,
+        "wrong": 2,
+        "missed": 6,
+        "severe": 0,
+        "trigger_rate": 0.6406,
+        "latency_p50_ms": 7.39,
+        "latency_p95_ms": 10.19,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "none",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "hard_en": {
+        "n": 84,
+        "acc": 0.7857,
+        "right": 66,
+        "wrong": 9,
+        "missed": 9,
+        "severe": 0,
+        "trigger_rate": 0.6071,
+        "latency_p50_ms": 8.36,
+        "latency_p95_ms": 10.64,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": "direct",
+            "text": "I'm doing great, thanks for asking!",
+            "got": "none",
+            "prob": 0.341,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "You're not a stupid robot.",
+            "got": "none",
+            "prob": 0.164,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "none",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "none",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      }
+    },
+    "even_when_unsure": {
+      "test_glm_all": {
+        "n": 462,
+        "acc": 0.8615,
+        "right": 398,
+        "wrong": 51,
+        "missed": 13,
+        "severe": 10,
+        "trigger_rate": 0.7489,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0637\u064a\u0628 \u0643\u0645 \u0648\u0627\u062d\u062f \u0628\u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u062a\u0628\u0639 \u062d\u0641\u064a\u062f\u064a",
+            "got": "mock",
+            "prob": 0.262,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Va bene, rimarr\u00f2 acceso per la riunione delle otto.",
+            "got": "sad",
+            "prob": 0.093,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Du willst mir erz\u00e4hlen, die Serie l\u00e4uft schon seit f\u00fcnf Jahren und ich entdecke sie erst jetzt?",
+            "got": "none",
+            "prob": 0.004,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u541b\u306e\u304a\u5144\u3055\u3093\u3001\u65b0\u3057\u3044\u30d1\u30ba\u30eb\u306b\u5922\u4e2d\u3067\u6bce\u65e5\u697d\u3057\u305d\u3046\u3002",
+            "got": "excited",
+            "prob": 0.991,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "impatient",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0622\u0647 \u0645\u0646 \u0642\u0636\u0645 \u0646\u0635\u0641 \u0628\u0633\u0643\u0648\u062a\u0629 \u0648\u0623\u0639\u0627\u062f\u0647\u0627 \u0625\u0644\u0649 \u0627\u0644\u0639\u0644\u0628\u0629! \u0647\u0630\u0627 \u0627\u0633\u062a\u0641\u0632\u0627\u0632 \u0645\u0645\u0646\u0647\u062c \u064a\u0633\u062a\u062d\u0642 \u0632\u0626\u064a\u0631\u064a \u0627\u0644\u0643\u0627\u0645\u0644!",
+            "got": "no",
+            "prob": 0.485,
+            "src": "no",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Sen gelince sanki kaybolmu\u015f bir evcil dostum geri gelmi\u015f gibi oldum; bug\u00fcn seni kar\u015f\u0131lamak bana ger\u00e7",
+            "got": "yes_fast",
+            "prob": 0.47,
+            "src": "yes_fast",
+            "ok": [
+              "excited",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "sad",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          }
+        ]
+      },
+      "test_glm_react": {
+        "n": 187,
+        "acc": 0.8289,
+        "right": 155,
+        "wrong": 24,
+        "missed": 8,
+        "severe": 4,
+        "trigger_rate": 0.631,
+        "latency_p50_ms": 12.95,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0637\u064a\u0628 \u0643\u0645 \u0648\u0627\u062d\u062f \u0628\u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u062a\u0628\u0639 \u062d\u0641\u064a\u062f\u064a",
+            "got": "mock",
+            "prob": 0.262,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "impatient",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "sad",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Nach drei Mahnungen hat der Kunde nun gezahlt, die Kita-Geb\u00fchr ist damit erstmal gedeckt.",
+            "got": "none",
+            "prob": 0.009,
+            "src": "excited",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Misschien moet ik er gewoon aan wennen dat ik er niet echt bij hoor.",
+            "got": "none",
+            "prob": 0.004,
+            "src": "sad",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u041d\u0438\u0447\u0435\u0433\u043e \u0441\u0435\u0431\u0435, \u0432 \u0441\u0435\u0442\u0438 \u043f\u0440\u043e\u0434\u0430\u044e\u0442 \u0434\u0438\u043f\u0444\u0435\u0439\u043a \u0441 \u043c\u043e\u0438\u043c \u043b\u0438\u0446\u043e\u043c, \u044d\u0442\u043e \u0436\u0435 \u043a\u043e\u0448\u043c\u0430\u0440!",
+            "got": "no",
+            "prob": 0.852,
+            "src": "no",
+            "ok": [
+              "curious",
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "a sk\u0105d ty wiesz \u017ce dzi\u015b mam urodziny nikt ci tego nie m\u00f3wi\u0142",
+            "got": "sad",
+            "prob": 0.062,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "aspetta il cartone della mia nipotina parla di un cagnolino che ha paura dei tuoni ma poi diventa co",
+            "got": "laugh",
+            "prob": 0.108,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0412\u0441\u0435 \u0444\u043e\u0442\u043e\u0433\u0440\u0430\u0444\u0438\u0438 \u0437\u0430 \u043f\u044f\u0442\u044c \u043b\u0435\u0442 \u043f\u0440\u043e\u043f\u0430\u043b\u0438, \u0447\u0442\u043e \u043c\u043d\u0435 \u0442\u0435\u043f\u0435\u0440\u044c \u0434\u0435\u043b\u0430\u0442\u044c?!",
+            "got": "impatient",
+            "prob": 0.975,
+            "src": "impatient",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          }
+        ]
+      },
+      "test_glm_en": {
+        "n": 107,
+        "acc": 0.9252,
+        "right": 99,
+        "wrong": 6,
+        "missed": 2,
+        "severe": 1,
+        "trigger_rate": 0.8224,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "none",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Okay, timeout!",
+            "got": "yes",
+            "prob": 0.074,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Would you look at that cloud \u2014 it's shaped exactly like a wolf.",
+            "got": "none",
+            "prob": 0.003,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Hmm, your shoulders just went up to your ears \u2014 everything okay over there?",
+            "got": "mmh",
+            "prob": 0.288,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "I hear you, I hear you \u2014 but let's lower the volume a notch.",
+            "got": "yes",
+            "prob": 0.793,
+            "src": "yes",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "So you can bake now? Who programmed that in, because I'm genuinely impressed.",
+            "got": "yes",
+            "prob": 0.49,
+            "src": "yes",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          }
+        ]
+      },
+      "test_real_all": {
+        "n": 411,
+        "acc": 0.927,
+        "right": 381,
+        "wrong": 26,
+        "missed": 4,
+        "severe": 2,
+        "trigger_rate": 0.2628,
+        "latency_p50_ms": 11.98,
+        "latency_p95_ms": 25.18,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Es ist schwierig, sich absolut sicher zu sein, dass kein Hai tiefer tauchen kann. Es gibt immer noch",
+            "got": "curious",
+            "prob": 0.917,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It would be nearly impossible to get to the point of being immobile/bedbound without someone enablin",
+            "got": "defiant",
+            "prob": 0.063,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Was ist wenn die Kette zersprungen ist?",
+            "got": "curious",
+            "prob": 0.088,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u3044\u3044\u3048\u3001\u79c1\u306f\u30aa\u30fc\u30d7\u30f3\u30fb\u30a2\u30b7\u30b9\u30bf\u30f3\u30c8\u3067\u3059\u3002",
+            "got": "no",
+            "prob": 0.918,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "quero o sol e a lua juntos",
+            "got": "excited",
+            "prob": 0.758,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e04\u0e27\u0e23\u0e02\u0e1a\u0e04\u0e34\u0e14",
+            "got": "none",
+            "prob": 0.002,
+            "src": "mmh",
+            "ok": [
+              "curious",
+              "mmh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Ne dankon. Tio estis \u0109ion.",
+            "got": "yes",
+            "prob": 0.362,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_react": {
+        "n": 200,
+        "acc": 0.91,
+        "right": 182,
+        "wrong": 17,
+        "missed": 1,
+        "severe": 2,
+        "trigger_rate": 0.275,
+        "latency_p50_ms": 10.97,
+        "latency_p95_ms": 22.39,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It would be nearly impossible to get to the point of being immobile/bedbound without someone enablin",
+            "got": "defiant",
+            "prob": 0.063,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Was ist wenn die Kette zersprungen ist?",
+            "got": "curious",
+            "prob": 0.088,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Miten virheellinen muoto voisi vakiintua hyv\u00e4ksytt\u00e4v\u00e4ksi?",
+            "got": "impatient",
+            "prob": 0.984,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0447\u0443\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043d\u0435\u0434\u0435\u043b\u0438 \u0434\u043e \u043d\u0433 .. \u043e\u0445\u0440\u0435\u043d\u0435\u0442\u044c",
+            "got": "none",
+            "prob": 0.028,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Ne dankon. Tio estis \u0109ion.",
+            "got": "yes",
+            "prob": 0.362,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hello \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22?",
+            "got": "yes_fast",
+            "prob": 0.937,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "curious",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "NEXT TIME! ON THE CURSE OF OAK ISLAND!",
+            "got": "impatient",
+            "prob": 0.193,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Man, $22/hour would be the bees knees for me.",
+            "got": "mock",
+            "prob": 0.671,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_en": {
+        "n": 104,
+        "acc": 0.8846,
+        "right": 92,
+        "wrong": 12,
+        "missed": 0,
+        "severe": 2,
+        "trigger_rate": 0.3365,
+        "latency_p50_ms": 12.3,
+        "latency_p95_ms": 20.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It would be nearly impossible to get to the point of being immobile/bedbound without someone enablin",
+            "got": "defiant",
+            "prob": 0.063,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Sick BURN!",
+            "got": "devastated",
+            "prob": 0.995,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "That Moment when you suddenly find yourself in a 3 minute starring contest",
+            "got": "curious",
+            "prob": 0.569,
+            "src": "curious",
+            "ok": [
+              "excited",
+              "laugh"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "NEXT TIME! ON THE CURSE OF OAK ISLAND!",
+            "got": "impatient",
+            "prob": 0.193,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Man, $22/hour would be the bees knees for me.",
+            "got": "mock",
+            "prob": 0.671,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Really? Everything seems pretty in order to me",
+            "got": "curious",
+            "prob": 0.973,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "After analyzing Rick Sanchez from Rick And Morty using the g-factor cognitive framework I conclude, ",
+            "got": "impatient",
+            "prob": 0.256,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "how i can confidently act like sigma stereotipe when in the situation is not in control especialy in",
+            "got": "mmh",
+            "prob": 0.478,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "2018 was the worst year for Sydney Trains, I\u2019ve lost count of the number of cancelled services due t",
+            "got": "sad",
+            "prob": 0.915,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "impatient",
+              "no"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "She did that on purpose look at her feet shift over before she throws the punch.",
+            "got": "excited",
+            "prob": 0.26,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Yes, but kind of per definition these are sexist as well, because they would be a caricature of how ",
+            "got": "yes",
+            "prob": 0.103,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "hard_all": {
+        "n": 119,
+        "acc": 0.8571,
+        "right": 102,
+        "wrong": 12,
+        "missed": 5,
+        "severe": 1,
+        "trigger_rate": 0.6807,
+        "latency_p50_ms": 7.54,
+        "latency_p95_ms": 10.63,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "implied",
+            "text": "The whole team has been waiting for this moment for years.",
+            "got": "impatient",
+            "prob": 0.439,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "implied",
+            "text": "The milk has been in the sun for a week.",
+            "got": "none",
+            "prob": 0.003,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "no"
+            ]
+          }
+        ]
+      },
+      "hard_react": {
+        "n": 64,
+        "acc": 0.8906,
+        "right": 57,
+        "wrong": 4,
+        "missed": 3,
+        "severe": 1,
+        "trigger_rate": 0.6875,
+        "latency_p50_ms": 7.39,
+        "latency_p95_ms": 10.19,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          }
+        ]
+      },
+      "hard_en": {
+        "n": 84,
+        "acc": 0.8095,
+        "right": 68,
+        "wrong": 11,
+        "missed": 5,
+        "severe": 1,
+        "trigger_rate": 0.6548,
+        "latency_p50_ms": 8.36,
+        "latency_p95_ms": 10.64,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "none",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "none",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "none",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "implied",
+            "text": "The whole team has been waiting for this moment for years.",
+            "got": "impatient",
+            "prob": 0.439,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "implied",
+            "text": "The milk has been in the sun for a week.",
+            "got": "none",
+            "prob": 0.003,
+            "src": "sad",
+            "ok": [
+              "angry",
+              "defiant",
+              "no"
+            ]
+          }
+        ]
+      }
+    },
+    "every_turn": {
+      "test_glm_all": {
+        "n": 462,
+        "acc": 0.6472,
+        "right": 299,
+        "wrong": 163,
+        "missed": 0,
+        "severe": 10,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0639\u0644\u0649 \u0641\u0643\u0631\u0629 \u062d\u0641\u064a\u062f\u064a \u0645\u0646 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u064a\u0646 \u0628\u0627\u0644\u0647\u0627\u0643\u0627\u062b\u0648\u0646 \u0627\u0644\u0633\u0646\u0629",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Do you know a joke where the punchline is simply the word 'delighted'?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "also \u00e4h was ist mit dem zug",
+            "got": "mmh",
+            "prob": 0.004,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Insomma, la cena \u00e8 quasi pronta.",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0637\u064a\u0628 \u0643\u0645 \u0648\u0627\u062d\u062f \u0628\u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u062a\u0628\u0639 \u062d\u0641\u064a\u062f\u064a",
+            "got": "mock",
+            "prob": 0.262,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Va bene, rimarr\u00f2 acceso per la riunione delle otto.",
+            "got": "sad",
+            "prob": 0.093,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Du willst mir erz\u00e4hlen, die Serie l\u00e4uft schon seit f\u00fcnf Jahren und ich entdecke sie erst jetzt?",
+            "got": "mmh",
+            "prob": 0.004,
+            "src": "curious",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0645\u062a\u0649 \u062a\u0639\u0644\u0645\u062a \u0627\u0646 \u0645\u0627\u0645\u0627 \u0645\u062d\u062a\u0627\u062c\u0629 \u0642\u0647\u0648\u062a\u0647\u0627 \u0642\u0628\u0644 \u0627\u0644\u0633\u0627\u0628\u0639\u0629 \u0627\u0644\u0635\u0628\u062d \u064a\u0627 \u0631\u064a\u062a\u0634\u064a \u0645\u064a\u0646\u064a",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u884c\uff0c\u5c31\u542c\u4f60\u7684\u3002",
+            "got": "mmh",
+            "prob": 0.003,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Knipperen doe je zo'n vijftien keer per minuut.",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_glm_react": {
+        "n": 187,
+        "acc": 0.5187,
+        "right": 97,
+        "wrong": 90,
+        "missed": 0,
+        "severe": 4,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 12.95,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0639\u0644\u0649 \u0641\u0643\u0631\u0629 \u062d\u0641\u064a\u062f\u064a \u0645\u0646 \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u064a\u0646 \u0628\u0627\u0644\u0647\u0627\u0643\u0627\u062b\u0648\u0646 \u0627\u0644\u0633\u0646\u0629",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "also \u00e4h was ist mit dem zug",
+            "got": "curious",
+            "prob": 0.004,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Insomma, la cena \u00e8 quasi pronta.",
+            "got": "mmh",
+            "prob": 0.002,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0637\u064a\u0628 \u0643\u0645 \u0648\u0627\u062d\u062f \u0628\u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u062a\u0628\u0639 \u062d\u0641\u064a\u062f\u064a",
+            "got": "mock",
+            "prob": 0.262,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0645\u062a\u0649 \u062a\u0639\u0644\u0645\u062a \u0627\u0646 \u0645\u0627\u0645\u0627 \u0645\u062d\u062a\u0627\u062c\u0629 \u0642\u0647\u0648\u062a\u0647\u0627 \u0642\u0628\u0644 \u0627\u0644\u0633\u0627\u0628\u0639\u0629 \u0627\u0644\u0635\u0628\u062d \u064a\u0627 \u0631\u064a\u062a\u0634\u064a \u0645\u064a\u0646\u064a",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u884c\uff0c\u5c31\u542c\u4f60\u7684\u3002",
+            "got": "mmh",
+            "prob": 0.003,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "auf den \u00e4hm zetteln von der bank steht immer sorgenfrei und froh was hei\u00dft das genau",
+            "got": "yes",
+            "prob": 0.821,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0926\u0947\u0916\u0924\u0947 \u0939\u0948\u0902, \u0915\u094d\u092f\u093e \u0928\u093f\u0915\u0932\u0924\u093e \u0939\u0948\u0964",
+            "got": "curious",
+            "prob": 0.019,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Che capogiro, la stanza mi gira tutta, fammi sedere subito.",
+            "got": "impatient",
+            "prob": 0.421,
+            "src": "impatient",
+            "ok": [
+              "curious",
+              "mmh",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0938\u091a \u092e\u0947\u0902? \u0915\u093f\u0924\u0928\u093e \u0921\u0947\u091f\u093e \u0907\u0915\u091f\u094d\u0920\u093e \u0939\u0941\u0906?",
+            "got": "curious",
+            "prob": 0.987,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0913\u0915\u0947, \u0920\u0940\u0915 \u0939\u0948\u0964",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u603b\u7b97\u5fd9\u5b8c\u4e86\uff0c\u5509\u3002",
+            "got": "sad",
+            "prob": 0.512,
+            "src": "sad",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes"
+            ]
+          }
+        ]
+      },
+      "test_glm_en": {
+        "n": 107,
+        "acc": 0.7664,
+        "right": 82,
+        "wrong": 25,
+        "missed": 0,
+        "severe": 1,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 12.99,
+        "latency_p95_ms": 18.99,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Do you know a joke where the punchline is simply the word 'delighted'?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Is it just me, or is the wind howling like a monster out there?",
+            "got": "devastated",
+            "prob": 0.916,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "You fell asleep during episode two. Don't worry, I'll defend you from spoilers, it's my sacred duty!",
+            "got": "mmh",
+            "prob": 0.892,
+            "src": "mmh",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Reportedly, most comedians fear silence more than hecklers, and my audio logs support that.",
+            "got": "curious",
+            "prob": 0.003,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "The kid next door built his own video game at ten years old.",
+            "got": "mmh",
+            "prob": 0.029,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "we learned about robots at school and our teacher said they use like sensors to see stuff",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Ever heard the furious alarm clock joke?",
+            "got": "mmh",
+            "prob": 0.002,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "uh i think the wifi password is on the fridge",
+            "got": "curious",
+            "prob": 0.004,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "i already turned the computer off",
+            "got": "mmh",
+            "prob": 0.002,
+            "src": "mock",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Okay, timeout!",
+            "got": "yes",
+            "prob": 0.074,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "One clown in the documentary said his whole job is turning sadness into confetti.",
+            "got": "curious",
+            "prob": 0.004,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "bluetooth is how my headphones work i think but honestly i dont get it",
+            "got": "mmh",
+            "prob": 0.027,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_all": {
+        "n": 411,
+        "acc": 0.2044,
+        "right": 84,
+        "wrong": 327,
+        "missed": 0,
+        "severe": 2,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 11.98,
+        "latency_p95_ms": 25.18,
+        "sample_misses": [
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\u0141a\u0144cuch nie by\u0142 nigdzie przymocowany",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Garai guztietako rock talde onenak zehaztea subjektiboa da.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Amennyiben \u00e1ram el\u00e9rhet\u0151 fixen. Egy elektromos f\u0171t\u0151test megtenn\u00e9 hat\u00e1s\u00e1t.",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "OpenAI-k garatutako hizkuntza-modela naiz, ez ditut emozioik edo iritzi pertsonalik.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "sad",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0427\u0438\u0442\u0430\u044e \u043a\u043d\u0438\u0436\u043a\u0438 \u0442\u0430 \u0434\u0438\u0432\u043b\u044e\u0441\u044f \u0444\u0456\u043b\u044c\u043c\u0438, \u0406\u043d\u043e\u0434\u0456 \u043f\u0440\u043e\u0432\u043e\u0434\u0436\u0443 \u0447\u0430\u0441 \u0437 \u0434\u0440\u0443\u0437\u044f\u043c\u0438",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "1+1=2",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0e41\u0e25\u0e49\u0e27\u0e17\u0e33\u0e44\u0e21\u0e16\u0e36\u0e07\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e18\u0e34\u0e01\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e2b\u0e23\u0e37\u0e2d Leap Second \u0e02\u0e36\u0e49\u0e19\u0e21\u0e32\u0e44\u0e14\u0e49",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "\ud604\uc7ac(2023\ub144 3\uc6d4 5\uc77c) \ubbf8\uad6d \uad6d\ucc44 \ucd1d\uc561\uc740 \uc57d $29\uc870(29,000,000,000,000)\uc785\ub2c8\ub2e4.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Es ist schwierig, sich absolut sicher zu sein, dass kein Hai tiefer tauchen kann. Es gibt immer noch",
+            "got": "curious",
+            "prob": 0.917,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Hawaira joateko lehenik eta behin hegazkin bidai bat planifikatu beharko genuke.",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Existem diversas brincadeiras que podem ser feitas entre amigos adultos em casa.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_react": {
+        "n": 200,
+        "acc": 0.19,
+        "right": 38,
+        "wrong": 162,
+        "missed": 0,
+        "severe": 2,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 10.97,
+        "latency_p95_ms": 22.39,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0427\u0438\u0442\u0430\u044e \u043a\u043d\u0438\u0436\u043a\u0438 \u0442\u0430 \u0434\u0438\u0432\u043b\u044e\u0441\u044f \u0444\u0456\u043b\u044c\u043c\u0438, \u0406\u043d\u043e\u0434\u0456 \u043f\u0440\u043e\u0432\u043e\u0434\u0436\u0443 \u0447\u0430\u0441 \u0437 \u0434\u0440\u0443\u0437\u044f\u043c\u0438",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "\u0e41\u0e25\u0e49\u0e27\u0e17\u0e33\u0e44\u0e21\u0e16\u0e36\u0e07\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e18\u0e34\u0e01\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e2b\u0e23\u0e37\u0e2d Leap Second \u0e02\u0e36\u0e49\u0e19\u0e21\u0e32\u0e44\u0e14\u0e49",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "C'est \u00e0 dire c'est possible ? \u00c7a d\u00e9pend des personnes ?",
+            "got": "mmh",
+            "prob": 0.007,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Kiuj estas la plej gravaj lingvoj en la mondo?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Do you have the ability to write something in the style of a commonly known author?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Quelle sont les derni\u00e8res recommandations pour d\u00e9buter un projet d'application web avec React comme ",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "yes",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It would be nearly impossible to get to the point of being immobile/bedbound without someone enablin",
+            "got": "defiant",
+            "prob": 0.063,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "What are some specific examples of log managements tools?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Was ist wenn die Kette zersprungen ist?",
+            "got": "curious",
+            "prob": 0.088,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "V\u1ee3 c\u1ee7a vua H\u00e0m Nghi t\u00ean l\u00e0 g\u00ec?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "K\u1ec3 cho tao l\u1ecbch s\u1eed c\u1ee7a \u0111\u1ecbnh l\u00fd cu\u1ed1i c\u00f9ng c\u1ee7a Fermat.",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "test_real_en": {
+        "n": 104,
+        "acc": 0.2212,
+        "right": 23,
+        "wrong": 81,
+        "missed": 0,
+        "severe": 2,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 12.3,
+        "latency_p95_ms": 20.99,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Hi. I'm lonely and kinda shy and I don't have any friends. Can you be my friend?  What else can you ",
+            "got": "sad",
+            "prob": 0.478,
+            "src": "sad",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Do you have the ability to write something in the style of a commonly known author?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Stoicism is a philosophy that teaches individuals to focus on what they can control and accept what ",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "It would be nearly impossible to get to the point of being immobile/bedbound without someone enablin",
+            "got": "defiant",
+            "prob": 0.063,
+            "src": "defiant",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "What are some specific examples of log managements tools?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Aix-en-Provence is a small town in south of the France in the Provence-Alpes-C\u00f4te d'Azur Region.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "May to October.",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": null,
+            "text": "Can you please tell me what is the task?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Was battlezone a successful game?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Can you provide more of a description of Max?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Just do it. Straight up ask if he wants to date in clear terms. If he doesn't no reason you can't st",
+            "got": "mmh",
+            "prob": 0.023,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": null,
+            "text": "Which are more successful for accurately representing the people?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "hard_all": {
+        "n": 119,
+        "acc": 0.5966,
+        "right": 71,
+        "wrong": 48,
+        "missed": 0,
+        "severe": 1,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 7.54,
+        "latency_p95_ms": 10.63,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "mmh",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I don't think that's disgusting.",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "No, I'm not scared.",
+            "got": "mmh",
+            "prob": 0.025,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I'm not angry with you.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "mmh",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          }
+        ]
+      },
+      "hard_react": {
+        "n": 64,
+        "acc": 0.6406,
+        "right": 41,
+        "wrong": 23,
+        "missed": 0,
+        "severe": 1,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 7.39,
+        "latency_p95_ms": 10.19,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "mmh",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "My daughter took her first steps today.",
+            "got": "mmh",
+            "prob": 0.049,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "what time is it",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "yes_fast",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "Could you tell me a joke?",
+            "got": "mmh",
+            "prob": 0.006,
+            "src": "laugh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "How do you spell furious?",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "What's the saddest song ever written?",
+            "got": "mmh",
+            "prob": 0.001,
+            "src": "devastated",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "Do you think I should tell her?",
+            "got": "curious",
+            "prob": 0.003,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "neutral",
+            "text": "Can you show me a dance move?",
+            "got": "mmh",
+            "prob": 0.02,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          }
+        ]
+      },
+      "hard_en": {
+        "n": 84,
+        "acc": 0.5476,
+        "right": 46,
+        "wrong": 38,
+        "missed": 0,
+        "severe": 1,
+        "trigger_rate": 1.0,
+        "latency_p50_ms": 8.36,
+        "latency_p95_ms": 10.64,
+        "sample_misses": [
+          {
+            "kind": "react",
+            "cat": "direct",
+            "text": "I got the job.",
+            "got": "mmh",
+            "prob": 0.015,
+            "src": "yes",
+            "ok": [
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "That is not funny at all.",
+            "got": "impatient",
+            "prob": 0.95,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I don't think that's disgusting.",
+            "got": "curious",
+            "prob": 0.002,
+            "src": "curious",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "No, I'm not scared.",
+            "got": "mmh",
+            "prob": 0.025,
+            "src": "no",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I'm not angry with you.",
+            "got": "curious",
+            "prob": 0.001,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "I wouldn't call that amazing.",
+            "got": "excited",
+            "prob": 0.951,
+            "src": "excited",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "say",
+            "cat": "negation",
+            "text": "There's nothing to be sorry about.",
+            "got": "mmh",
+            "prob": 0.605,
+            "src": "mmh",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "I don't love you.",
+            "got": "defiant",
+            "prob": 0.883,
+            "src": "defiant",
+            "ok": [
+              "devastated",
+              "sad"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "negation",
+            "text": "That wasn't funny.",
+            "got": "impatient",
+            "prob": 0.954,
+            "src": "impatient",
+            "ok": [
+              "none"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "The doctor said the tumor is benign.",
+            "got": "devastated",
+            "prob": 0.087,
+            "src": "devastated",
+            "ok": [
+              "excited",
+              "mmh",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "We're expecting a baby in March!",
+            "got": "mmh",
+            "prob": 0.015,
+            "src": "excited",
+            "ok": [
+              "curious",
+              "excited",
+              "yes",
+              "yes_fast"
+            ]
+          },
+          {
+            "kind": "react",
+            "cat": "implied",
+            "text": "They gave my seat to someone else.",
+            "got": "mock",
+            "prob": 0.342,
+            "src": "mock",
+            "ok": [
+              "angry",
+              "defiant",
+              "devastated",
+              "impatient",
+              "no",
+              "sad"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "microduck_cases": {
+    "when_necessary": {
+      "n": 50,
+      "acc": 0.84,
+      "right": 42,
+      "wrong": 0,
+      "missed": 8,
+      "severe": 0,
+      "trigger_rate": 0.48,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": [
+        {
+          "kind": "react",
+          "cat": "positive",
+          "text": "Good duck! You nailed that step!",
+          "got": "none",
+          "prob": 0.514,
+          "src": "yes",
+          "ok": [
+            "excited",
+            "yes",
+            "yes_fast"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "positive",
+          "text": "Whoa, you actually climbed the stair!",
+          "got": "none",
+          "prob": 0.758,
+          "src": "curious",
+          "ok": [
+            "curious",
+            "excited"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "empathy",
+          "text": "My cat passed away this morning.",
+          "got": "none",
+          "prob": 0.797,
+          "src": "devastated",
+          "ok": [
+            "devastated",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "empathy",
+          "text": "I lost my job today.",
+          "got": "none",
+          "prob": 0.789,
+          "src": "sad",
+          "ok": [
+            "devastated",
+            "mmh",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "negative",
+          "text": "Hurry up, we have been waiting ten minutes!",
+          "got": "none",
+          "prob": 0.749,
+          "src": "impatient",
+          "ok": [
+            "angry",
+            "defiant",
+            "impatient"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "negative",
+          "text": "Someone stole my bike right off the porch.",
+          "got": "none",
+          "prob": 0.483,
+          "src": "sad",
+          "ok": [
+            "angry",
+            "devastated",
+            "mmh",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "long_end",
+          "text": "So we drove all the way across town in pouring rain, waited in line at the workshop for forty minute",
+          "got": "none",
+          "prob": 0.579,
+          "src": "excited",
+          "ok": [
+            "excited",
+            "yes",
+            "yes_fast"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "long_end",
+          "text": "Today started out pretty normal, I got coffee, answered a few emails, checked the weather forecast f",
+          "got": "none",
+          "prob": 0.755,
+          "src": "devastated",
+          "ok": [
+            "devastated",
+            "sad"
+          ]
+        }
+      ]
+    },
+    "when_necessary_en": {
+      "n": 46,
+      "acc": 0.8261,
+      "right": 38,
+      "wrong": 0,
+      "missed": 8,
+      "severe": 0,
+      "trigger_rate": 0.4565,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": [
+        {
+          "kind": "react",
+          "cat": "positive",
+          "text": "Good duck! You nailed that step!",
+          "got": "none",
+          "prob": 0.514,
+          "src": "yes",
+          "ok": [
+            "excited",
+            "yes",
+            "yes_fast"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "positive",
+          "text": "Whoa, you actually climbed the stair!",
+          "got": "none",
+          "prob": 0.758,
+          "src": "curious",
+          "ok": [
+            "curious",
+            "excited"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "empathy",
+          "text": "My cat passed away this morning.",
+          "got": "none",
+          "prob": 0.797,
+          "src": "devastated",
+          "ok": [
+            "devastated",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "empathy",
+          "text": "I lost my job today.",
+          "got": "none",
+          "prob": 0.789,
+          "src": "sad",
+          "ok": [
+            "devastated",
+            "mmh",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "negative",
+          "text": "Hurry up, we have been waiting ten minutes!",
+          "got": "none",
+          "prob": 0.749,
+          "src": "impatient",
+          "ok": [
+            "angry",
+            "defiant",
+            "impatient"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "negative",
+          "text": "Someone stole my bike right off the porch.",
+          "got": "none",
+          "prob": 0.483,
+          "src": "sad",
+          "ok": [
+            "angry",
+            "devastated",
+            "mmh",
+            "sad"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "long_end",
+          "text": "So we drove all the way across town in pouring rain, waited in line at the workshop for forty minute",
+          "got": "none",
+          "prob": 0.579,
+          "src": "excited",
+          "ok": [
+            "excited",
+            "yes",
+            "yes_fast"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "long_end",
+          "text": "Today started out pretty normal, I got coffee, answered a few emails, checked the weather forecast f",
+          "got": "none",
+          "prob": 0.755,
+          "src": "devastated",
+          "ok": [
+            "devastated",
+            "sad"
+          ]
+        }
+      ]
+    },
+    "when_sure": {
+      "n": 50,
+      "acc": 1.0,
+      "right": 50,
+      "wrong": 0,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.66,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": []
+    },
+    "when_sure_en": {
+      "n": 46,
+      "acc": 1.0,
+      "right": 46,
+      "wrong": 0,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.6522,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": []
+    },
+    "even_when_unsure": {
+      "n": 50,
+      "acc": 1.0,
+      "right": 50,
+      "wrong": 0,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.66,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": []
+    },
+    "even_when_unsure_en": {
+      "n": 46,
+      "acc": 1.0,
+      "right": 46,
+      "wrong": 0,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.6522,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": []
+    },
+    "every_turn": {
+      "n": 50,
+      "acc": 0.82,
+      "right": 41,
+      "wrong": 9,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.84,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": [
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "What time is it?",
+          "got": "mmh",
+          "prob": 0.002,
+          "src": "yes_fast",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The movie is called Rage and it came out in 2014.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "mmh",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "How do you spell furious?",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "devastated",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The battery is at sixty-four percent.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "devastated",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "A sad song is usually written in a minor key.",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "defiant",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "Tell me about the Rockchip RK3566 processor.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "curious",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "Play something by the band Love.",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "excited",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The train leaves at 6:40 PM from platform four.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "defiant",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "multilingual",
+          "text": "\u73b0\u5728\u51e0\u70b9\u4e86\uff1f",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "mmh",
+          "ok": [
+            "none"
+          ]
+        }
+      ]
+    },
+    "every_turn_en": {
+      "n": 46,
+      "acc": 0.8261,
+      "right": 38,
+      "wrong": 8,
+      "missed": 0,
+      "severe": 0,
+      "trigger_rate": 0.8261,
+      "latency_p50_ms": 8.43,
+      "latency_p95_ms": 11.48,
+      "sample_misses": [
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "What time is it?",
+          "got": "mmh",
+          "prob": 0.002,
+          "src": "yes_fast",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The movie is called Rage and it came out in 2014.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "mmh",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "How do you spell furious?",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "devastated",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The battery is at sixty-four percent.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "devastated",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "A sad song is usually written in a minor key.",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "defiant",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "Tell me about the Rockchip RK3566 processor.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "curious",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "Play something by the band Love.",
+          "got": "mmh",
+          "prob": 0.001,
+          "src": "excited",
+          "ok": [
+            "none"
+          ]
+        },
+        {
+          "kind": "react",
+          "cat": "neutral",
+          "text": "The train leaves at 6:40 PM from platform four.",
+          "got": "curious",
+          "prob": 0.001,
+          "src": "defiant",
+          "ok": [
+            "none"
+          ]
+        }
+      ]
+    }
+  }
+}
