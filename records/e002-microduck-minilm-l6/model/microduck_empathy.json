@@ -1,0 +1,58 @@
+{
+  "format": "microduck-empathy/1",
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "languages": "en",
+  "labels": [
+    "angry",
+    "curious",
+    "defiant",
+    "devastated",
+    "excited",
+    "impatient",
+    "laugh",
+    "mmh",
+    "mock",
+    "no",
+    "sad",
+    "yes",
+    "yes_fast",
+    "none"
+  ],
+  "scale": 10.0,
+  "max_tokens": 64,
+  "train_seconds": 1323.8,
+  "onnx_sizes_mb": {
+    "model.onnx": 86.18,
+    "model_qint8.onnx": 21.8
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.7257,
+      "val_acc_040": 0.7908,
+      "val_severe_040": 8,
+      "seconds": 292.8
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.252,
+      "val_acc_040": 0.824,
+      "val_severe_040": 10,
+      "seconds": 463.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8411,
+      "val_acc_040": 0.8316,
+      "val_severe_040": 14,
+      "seconds": 283.4
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6452,
+      "val_acc_040": 0.8291,
+      "val_severe_040": 12,
+      "seconds": 281.9
+    }
+  ]
+}

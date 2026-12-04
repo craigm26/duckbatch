@@ -1,0 +1,27 @@
+{
+  "format": "microduck-empathy/1",
+  "base_model": "HuggingFaceM4/reachy-gestures (frozen multilingual MiniLM-L12 qint8) + native Microduck 14-class heads",
+  "languages": "all",
+  "labels": [
+    "angry",
+    "curious",
+    "defiant",
+    "devastated",
+    "excited",
+    "impatient",
+    "laugh",
+    "mmh",
+    "mock",
+    "no",
+    "sad",
+    "yes",
+    "yes_fast",
+    "none"
+  ],
+  "scale": 10.0,
+  "max_tokens": 64,
+  "train_rows": 10000,
+  "native_aug_rows": 1280,
+  "train_seconds": 70.7,
+  "head_size_kb": 43.1
+}
