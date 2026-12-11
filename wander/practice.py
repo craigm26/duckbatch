@@ -15,6 +15,20 @@ the floor 0.72 m below every side. `stair` is the living room with a stairwell o
 down. `threshold` is the living room with a 3 cm door sill across the duck's way: too low for the
 depth sensor to tell from the floor, and enough to stop a small duck's feet. A duck whose centre
 goes over a drop falls, and the crossing is counted in `edge_crossings`.
+
+**What it answers, in the real wire's shapes** (duck-ipc-proto, as duck-studio's mock robotd
+transcribes it): `robot.subscribe`, `tof.stream`, `robot.stop`, `robot.do` (an IntentResult),
+`robot.skills` (a SkillsResult: the stock kicks and roll, the daemon's built-ins, and the brain's
+emotions), `robot.health` (a HealthResult with `battery: {volts, percent}`), `robot.look` (a
+LookResult: the head joints it chose and whether it clamped) and `robot.mode`. Everything else
+raises "is not something the practice duck does", `robot.relax` and `robot.shutdown` above all, so a
+test catches any client that would send one.
+
+**It keeps an ordered log** of every call and notification it was sent, and what came of each, in
+`duck.log`. A test can then say "robot.stop was the next thing sent after the HOLD" and mean it.
+
+**A script makes things happen on cue**: a fall, a lift, a limp policy, a battery running down, a
+lane that drops or answers 429. See `fixtures.py`.
 """
 
 from __future__ import annotations
@@ -23,8 +37,12 @@ import math
 import random
 import threading
 import time
+from collections import deque
 from dataclasses import dataclass, field
 from typing import Any
+
+from fixtures import LaneDropped, Script
+from lane_api import LaneBlocked
 
 ROOM_X, ROOM_Y = 3.0, 2.4          # a living-room corner, metres
 HEAD_Z = 0.21                      # the sensor's height when standing
@@ -36,6 +54,45 @@ DEADMAN_S = 0.5
 BUDGET = 400
 WINDOW_S = 60.0
 IDLE_S = 120.0                     # an unsubscribed duck stops simulating after this
+LOG_MAX = 20000                    # entries kept in the call log; the oldest go first
+
+# The nod-like move the glasses' "approve one skill" flow asks for. UNVERIFIED: no stock Microduck
+# skill is called this, and duck-studio's DuckReacts only hopes a real duck reports it. One constant,
+# so the day a real duck's `robot.skills` names its nod, one line changes.
+NOD_SKILL = "yes"
+
+# SkillsResult, as robotd 0.15.1 answered it in duck-sim with the stock set (duck-studio's
+# bridge/mock-robotd.py transcribes it): the configured table, then the daemon's own.
+STOCK_SKILLS = [
+    {"name": "roulade", "path": "roulade.onnx", "duration": 1, "command": [0, 0, 0],
+     "chain": True, "unwind": [0, 0, 0], "unwind_s": 0},
+    {"name": "kick_left", "path": "ball_kick_left.onnx", "duration": 0.5, "command": [0, 0, 0],
+     "chain": False, "unwind": [0, 0, 0], "unwind_s": 0},
+    {"name": "kick_right", "path": "ball_kick_right.onnx", "duration": 0.5, "command": [0, 0, 0],
+     "chain": False, "unwind": [0, 0, 0], "unwind_s": 0},
+]
+BUILT_IN = ["ground_pick", "sit_toggle"]
+# The brain's emotions (`robot.do curious / yes / excited`), which this duck plays as skills.
+EMOTIONS = [NOD_SKILL, "curious", "excited"]
+
+# What the practice duck answers as a call, and what it takes as a notification. Nothing else.
+CALLS = ("robot.subscribe", "tof.stream", "robot.stop", "robot.do", "robot.skills", "robot.health",
+         "robot.look", "robot.mode")
+NOTIFIES = ("robot.move", "robot.head", "robot.sound")
+
+# Head joint limits the practice duck clamps a look to, radians.
+HEAD_LIMITS = {"neck_pitch": (-0.6, 0.6), "head_pitch": (-0.6, 0.6), "head_yaw": (-1.2, 1.2), "head_roll": (0.0, 0.0)}
+
+
+@dataclass(frozen=True)
+class Entry:
+    """One thing sent to the practice duck."""
+    seq: int
+    t: float
+    kind: str              # "call" or "notify"
+    method: str
+    params: dict
+    outcome: str           # "ok", "refused", "blocked", "dropped"
 
 
 @dataclass
@@ -123,9 +180,14 @@ class PracticeDuck:
     """Implements the runner's `Lane`: call, notify, latest."""
 
     def __init__(self, seed: int = 1, budget: int | None = BUDGET, clock=time.monotonic,
-                 auto: bool = True, room: str = "living"):
+                 auto: bool = True, room: str = "living", script: Script | None = None):
         self.rng = random.Random(seed)
         self.clock = clock
+        self.script = script or Script()
+        self.born = clock()
+        self.log: deque[Entry] = deque(maxlen=LOG_MAX)
+        self._seq = 0
+        self._log_lock = threading.Lock()
         self.budget = budget
         self.room = ROOMS[room]()
         self.x, self.y, self.yaw = self.room.start
@@ -158,6 +220,18 @@ class PracticeDuck:
     # -- Lane -------------------------------------------------------------------------------------
     def call(self, method: str, params: dict[str, Any] | None = None) -> Any:
         params = params or {}
+        now = self.clock()
+        lane = self.script.lane(now - self.born)
+        if lane is not None and lane.kind == "lane_drop":
+            self._record("call", method, params, "dropped", now)
+            raise LaneDropped(f"{method}: the lane to the practice duck dropped")
+        if lane is not None:
+            self._record("call", method, params, "blocked", now)
+            return self._blocked(method, lane, now)
+        if method not in CALLS:
+            self._record("call", method, params, "refused", now)
+            raise RuntimeError(f"{method} is not something the practice duck does")
+        self._record("call", method, params, "ok", now)
         if method == "robot.subscribe":
             self.subscribed = True
             return {"policy": "velstand (practice)"}
@@ -166,22 +240,102 @@ class PracticeDuck:
             return {"accepted": True, "sensor": "VL53L8CX (practice)", "unavailable": None,
                     "rows": ROWS, "cols": COLS, "hz": 15}
         if method == "robot.stop":
-            self.twist, self.twist_at = (0.0, 0.0, 0.0), self.clock()
+            self.twist, self.twist_at = (0.0, 0.0, 0.0), now
             return None
         if method == "robot.do":
-            self.notes.append(f"played {params.get('skill')}")
-            return None
-        raise RuntimeError(f"{method} is not something the practice duck does")
+            skill = params.get("skill")
+            if skill not in self.skill_names():
+                self.notes.append(f"refused {skill}")
+                return {"accepted": False, "reason": f"no skill named {skill!r} on this duck"}
+            self.notes.append(f"played {skill}")
+            return {"accepted": True}
+        if method == "robot.skills":
+            return {"skills": [dict(s) for s in STOCK_SKILLS]
+                    + [{"name": n, "path": f"{n}.onnx (practice)", "duration": 1, "command": [0, 0, 0],
+                        "chain": False, "unwind": [0, 0, 0], "unwind_s": 0} for n in EMOTIONS],
+                    "built_in": list(BUILT_IN)}
+        if method == "robot.health":
+            return self.health(now)
+        if method == "robot.look":
+            return self.look(params)
+        return {"mode": "walk", "autonomous": False}      # robot.mode
 
     def notify(self, method: str, params: dict[str, Any]) -> bool:
+        now = self.clock()
+        lane = self.script.lane(now - self.born)
+        if lane is not None and lane.kind == "lane_drop":
+            self._record("notify", method, params, "dropped", now)
+            return False
+        if lane is not None:
+            self._record("notify", method, params, "blocked", now)
+            return self._blocked(method, lane, now)   # type: ignore[return-value]
+        if method not in NOTIFIES:
+            self._record("notify", method, params, "refused", now)
+            raise RuntimeError(f"{method} is not something the practice duck does")
+        self._record("notify", method, params, "ok", now)
         if method == "robot.move":
-            self.twist = (float(params.get("vx", 0)), float(params.get("vy", 0)), float(params.get("vyaw", 0)))
-            self.twist_at = self.clock()
+            if not self._held(now):
+                self.twist = (float(params.get("vx", 0)), float(params.get("vy", 0)), float(params.get("vyaw", 0)))
+                self.twist_at = now
         elif method == "robot.head":
             self.head = [params.get(k, 0.0) for k in ("neck_pitch", "head_pitch", "head_yaw", "head_roll")]
-        elif method == "robot.sound":
-            pass
         return True
+
+    # -- the call log -----------------------------------------------------------------------------
+    def _record(self, kind: str, method: str, params: dict, outcome: str, now: float) -> None:
+        with self._log_lock:
+            self._seq += 1
+            self.log.append(Entry(self._seq, now, kind, method, dict(params), outcome))
+
+    def methods(self, outcome: str | None = "ok") -> list[str]:
+        """The methods sent, in order; by default only those the duck took."""
+        with self._log_lock:
+            return [e.method for e in self.log if outcome is None or e.outcome == outcome]
+
+    def after(self, seq: int) -> list[Entry]:
+        """Everything sent after log entry `seq`, in order."""
+        with self._log_lock:
+            return [e for e in self.log if e.seq > seq]
+
+    def mark(self) -> int:
+        """The current end of the log, for `after`."""
+        with self._log_lock:
+            return self._seq
+
+    # -- answers ----------------------------------------------------------------------------------
+    def skill_names(self) -> list[str]:
+        return [s["name"] for s in STOCK_SKILLS] + EMOTIONS + BUILT_IN
+
+    def _blocked(self, method: str, lane, now: float) -> LaneBlocked:
+        until = self.born + lane.until if lane.until is not None else math.inf
+        return LaneBlocked(method, lane.retry_after_s, until, "practice duck fixture")
+
+    def _held(self, t: float) -> bool:
+        """Lifted or limp: the legs do not walk, whatever the twist says."""
+        rel = t - self.born
+        return self.script.flag("picked_up", rel) or self.script.flag("limp", rel)
+
+    def health(self, now: float | None = None) -> dict:
+        """HealthResult, with the battery the script has run it down to."""
+        now = self.clock() if now is None else now
+        volts, percent = self.script.battery(now - self.born)
+        return {"healthy": not self.fallen, "degraded": False,
+                "control_loop": {"target_hz": 50.0, "achieved_hz": 50.0, "ticks": int(now * 50) % 2**31,
+                                 "missed": 0, "last_tick_age_ms": 20},
+                "battery": {"volts": volts, "percent": percent},
+                "bus": {"consecutive_errors": 0, "startup_failures": 0}}
+
+    def look(self, params: dict[str, Any]) -> dict:
+        """LookResult: a point in the trunk frame becomes head joints, clamped to their range."""
+        x, y, z = (float(params.get(k, 0.0)) for k in ("x", "y", "z"))
+        if x == y == 0.0:
+            x = 1.0
+        want = {"neck_pitch": float(params.get("neck_pitch", 0.0)),
+                "head_pitch": -math.atan2(z - (HEAD_Z - TRUNK_Z), math.hypot(x, y)),
+                "head_yaw": math.atan2(y, x), "head_roll": 0.0}
+        got = {k: min(max(v, HEAD_LIMITS[k][0]), HEAD_LIMITS[k][1]) for k, v in want.items()}
+        self.head = [got[k] for k in ("neck_pitch", "head_pitch", "head_yaw", "head_roll")]
+        return {"head": dict(got), "clamped": any(abs(got[k] - want[k]) > 1e-9 for k in got)}
 
     def latest(self, method: str) -> tuple[Any, float | None]:
         with self._lock:
@@ -211,7 +365,12 @@ class PracticeDuck:
     def step(self, now: float) -> None:
         dt = min(0.1, max(0.0, now - self._last))
         self._last = now
-        vx, _, wz = self.twist if now - self.twist_at <= DEADMAN_S else (0.0, 0.0, 0.0)
+        if self.script.flag("fallen", now - self.born) and not self.fallen:
+            self.fallen = True
+            self.notes.append("fell over (scripted)")
+            self.v = self.w = 0.0
+        fresh = now - self.twist_at <= DEADMAN_S and not self._held(now)
+        vx, _, wz = self.twist if fresh else (0.0, 0.0, 0.0)
         a = 1 - math.exp(-dt / 0.4)                       # getting going takes a moment
         self.v += a * (vx - self.v)
         self.w += a * (wz - self.w)
@@ -244,6 +403,10 @@ class PracticeDuck:
             self._publish("tof.frame", self.tof(), now)
 
     def _publish(self, method: str, params: dict, now: float) -> None:
+        lane = self.script.lane(now - self.born)
+        if lane is not None and lane.kind == "lane_drop":
+            self.dropped += 1                              # a dropped lane carries nothing back
+            return
         if self.budget is not None:
             if now - self._window >= WINDOW_S:
                 self._spent, self._window = 0, now
@@ -308,10 +471,14 @@ class PracticeDuck:
         return lower
 
     def state(self) -> dict:
-        return {"t": self.clock(), "movement": {"requested": list(self.twist), "applied": [self.v, 0, self.w],
+        now = self.clock()
+        rel = now - self.born
+        return {"t": now, "movement": {"requested": list(self.twist), "applied": [self.v, 0, self.w],
                                                 "limited_by": []},
                 "head": list(self.head), "policy": "walk",
-                "safety": {"fallen": self.fallen, "limp": False, "picked_up": False, "gravity": [0, 0, -1]},
+                "safety": {"fallen": self.fallen, "limp": self.script.flag("limp", rel),
+                           "picked_up": self.script.flag("picked_up", rel), "gravity": [0, 0, -1]},
+                "battery": self.health(now)["battery"],
                 "odom": {"position": [self.x, self.y, TRUNK_Z], "yaw": self.yaw},
                 # Where the sensor is, the way robotd reports it: in the trunk, from the head's
                 # pitch (this duck's head pitch tips the sensor, nose down positive), and the

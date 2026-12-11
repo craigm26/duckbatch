@@ -114,7 +114,7 @@ works around.
 
 ## Tested
 
-- 45 tests (`tests/`): blind means still, the floor is not a wall, a corner beside the path
+- The tests (`tests/`): blind means still, the floor is not a wall, a corner beside the path
   counts, a wall the duck turned to is not a visitor, the practice duck keeps the lane budget; and
   for W0, a drop or a missing floor is an edge, the brain stops, backs off and turns away, no
   practice session on the table or by the stair goes over (16 two-minute sessions), and with the
@@ -124,6 +124,32 @@ works around.
   `threshold`), with the lane limit and without. In the living room the brain's choices are the
   same as before the edge and stuck rules.
 - Not yet on a physical duck at the time of writing.
+
+## For other programs: the practice duck and the lane as libraries
+
+Two modules are meant to be imported by something that is not this Space, such as an agent host
+that lets a person approve one duck move from their glasses.
+
+- **`practice.py`** answers `robot.skills`, `robot.health` (battery as `{volts, percent}`),
+  `robot.look`, `robot.mode` and `robot.do` in the real wire's shapes, and keeps raising for every
+  verb it does not know, `robot.relax` and `robot.shutdown` included. `duck.log` records every
+  call and notification in order with what came of it, so a test can check that `robot.stop` was
+  the next thing sent after a HOLD. `fixtures.py` scripts a fall, a lift, a limp policy, a battery
+  running down, a dropped lane and a `429` at chosen times. The nod-like skill's name is one
+  constant, `NOD_SKILL`, and it is a guess until a real duck lists its own.
+- **`lane_api.py`** is the control lane through Pollen's rendezvous: `connect`, `call`,
+  `notify_move`, `subscribe`, `latest` and `stop_now()`. Moves and calls go through a paced queue
+  that keeps to half the rendezvous's limit. `stop_now()` drops queued moves and posts `robot.stop`
+  at once on its own connection. A `429` comes back as a `LaneBlocked` value and blocks further
+  sends until `unblock()`. Every request carries a `User-Agent` naming the calling program. The
+  token is read only from a file whose path the operator passes in, which must be owner-only and
+  outside this repository; nothing reads an environment variable or a default path, and the token
+  is never logged.
+
+`robot.stop` zeroes the twist and the duck stays standing. It is a software stop (0 PL/SIL), not
+an emergency stop, and it only reaches the duck while the lane is up. Keep a hand ready to pick the
+duck up. Tested against a fake rendezvous on loopback (`tests/test_lane_api.py`); not yet against
+the real one.
 
 ## Where this is going
 
