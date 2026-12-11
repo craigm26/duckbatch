@@ -139,7 +139,7 @@ that lets a person approve one duck move from their glasses.
   constant, `NOD_SKILL`, and it is a guess until a real duck lists its own.
 - **`lane_api.py`** is the control lane through Pollen's rendezvous: `connect`, `call`,
   `notify_move`, `subscribe`, `latest` and `stop_now()`. Moves and calls go through a paced queue
-  that keeps to half the rendezvous's limit. `stop_now()` drops queued moves and posts `robot.stop`
+  that keeps to half the rendezvous's limit. `stop_now()` drops every queued send but reads (moves, skills, looks) and posts `robot.stop`
   at once on its own connection. A `429` comes back as a `LaneBlocked` value and blocks further
   sends until `unblock()`. Every request carries a `User-Agent` naming the calling program. The
   token is read only from a file whose path the operator passes in, which must be owner-only and

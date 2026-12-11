@@ -182,6 +182,11 @@ def _retry_after(headers: Any) -> float | None:
 
 
 # -- the lane --------------------------------------------------------------------------------------
+# Calls that only read. `stop_now` keeps these queued; every other queued send is dropped.
+READS = frozenset({"robot.state", "robot.health", "robot.skills", "robot.mode", "robot.subscribe",
+                   "tof.stream"})
+
+
 @dataclass
 class _Item:
     envelope: dict[str, Any]
@@ -389,14 +394,20 @@ class Lane:
     def stop_now(self) -> Sent | LaneBlocked | LaneDown:
         """`robot.stop`, now, ahead of everything queued. The duck stays standing.
 
-        Drops every queued notification first, so no move queued before the stop arrives after it.
-        Tries once even while the lane is blocked. Answers whether the stop was POSTed, not whether
-        the duck stopped: read `robot.state` for that, and if it does not show, pick the duck up.
+        Drops every queued send that is not a read (`READS`) first, notifications and calls alike,
+        so nothing that moves the duck and was queued before the stop arrives after it. A dropped
+        call answers `LaneDown` ("dropped by stop"). Tries once even while the lane is blocked.
+        Answers whether the stop was POSTed, not whether the duck stopped: read `robot.state` for
+        that, and if it does not show, pick the duck up.
         """
         with self._cv:
-            self._queue = deque(i for i in self._queue if i.is_call)
+            dropped = [i for i in self._queue if not (i.is_call and i.envelope.get("method") in READS)]
+            self._queue = deque(i for i in self._queue if i.is_call and i.envelope.get("method") in READS)
             self._stop_epoch += 1
             chased = self._in_flight is not None and not self._in_flight.startswith("robot.stop")
+        for item in dropped:
+            if item.is_call:
+                self._fail_call(item.envelope, f"dropped by stop: {item.envelope.get('method', '?')}")
         if self._session_id is None:
             return LaneDown("robot.stop", self._down or "no session")
         if chased:
@@ -502,8 +513,8 @@ class Lane:
         blocked = LaneBlocked(method, retry, self.clock() + (retry if retry is not None else BLOCKED_DEFAULT_S),
                               _answered_by(headers))
         with self._cv:
-            if self._blocked is None:
-                self._blocked = blocked
+            if self._blocked is None or blocked.until > self._blocked.until:
+                self._blocked = blocked             # a later 429 extends the block, never shortens it
                 logger.warning("%s (answered by: %s)", blocked, blocked.answered_by or "nothing said")
             dropped = list(self._queue)
             self._queue.clear()

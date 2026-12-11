@@ -159,6 +159,60 @@ def test_stop_now_goes_ahead_of_twenty_queued_moves(token_file, fake):
     lane.close()
 
 
+def test_a_queued_motion_call_is_dropped_by_stop_and_never_follows_it(token_file, fake):
+    import threading
+    lane = open_lane(token_file, fake, send_every_s=0.3)
+    for _ in range(3):
+        assert lane.notify_move(0.1) is True
+    answers = {}
+    t = threading.Thread(target=lambda: answers.setdefault(
+        "do", lane.call("robot.do", {"skill": "kick_left"}, timeout=3.0)))
+    t.start()
+    assert wait_for(lambda: lane.queued() >= 3)
+    assert lane.stop_now() is True
+    t.join(timeout=5.0)
+    got = answers["do"]
+    assert isinstance(got, LaneDown) and not got and "dropped by stop" in got.reason
+    time.sleep(0.8)
+    methods = fake.rpc_methods()
+    after = methods[methods.index("robot.stop"):]
+    assert "robot.do" not in methods, methods
+    assert "robot.move" not in after, methods
+    lane.close()
+
+
+def test_stop_keeps_queued_reads(token_file, fake):
+    lane = open_lane(token_file, fake, send_every_s=0.3)
+    lane.notify_move(0.1)
+    lane.notify_move(0.1)
+    import threading
+    answers = {}
+    t = threading.Thread(target=lambda: answers.setdefault("mode", lane.call("robot.mode", timeout=3.0)))
+    t.start()
+    assert wait_for(lambda: lane.queued() >= 2)
+    assert lane.stop_now() is True
+    t.join(timeout=5.0)
+    assert answers["mode"] == {"mode": "walk", "autonomous": False}
+    lane.close()
+
+
+def test_a_later_429_extends_the_block(token_file, fake):
+    t = [0.0]
+    lane = open_lane(token_file, fake, clock=lambda: t[0])
+    fake.block_with = 429
+    fake.retry_after = "5"
+    assert isinstance(lane.call("robot.mode", timeout=3.0), LaneBlocked)
+    assert lane.blocked.until == 5.0
+    t[0] = 4.0
+    fake.retry_after = "30"
+    assert isinstance(lane.stop_now(), LaneBlocked)     # the stop still tries, and is refused again
+    assert lane.blocked.until == 34.0
+    t[0] = 6.0
+    fake.block_with = None
+    assert lane.unblock() is False               # the newer window has not ended
+    lane.close()
+
+
 def test_a_move_on_the_wire_when_stop_is_called_is_followed_by_another_stop(token_file):
     fake = FakeRendezvous(send_delay_s=0.3)      # every POST takes a while
     try:

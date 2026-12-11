@@ -200,3 +200,8 @@ def test_a_script_rejects_what_it_cannot_mean():
         Script().picked_up(at=2.0, until=1.0)
     with pytest.raises(ValueError):
         Script().battery_drop(at=0.0, to_volts=7.0, to_percent=140.0)
+
+
+def test_sound_is_a_call_answered_with_an_intent_result():
+    duck, _ = duck_at()
+    assert duck.call("robot.sound", {"tag": "greet"}) == {"accepted": True}

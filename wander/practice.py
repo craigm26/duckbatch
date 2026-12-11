@@ -20,7 +20,9 @@ goes over a drop falls, and the crossing is counted in `edge_crossings`.
 transcribes it): `robot.subscribe`, `tof.stream`, `robot.stop`, `robot.do` (an IntentResult),
 `robot.skills` (a SkillsResult: the stock kicks and roll, the daemon's built-ins, and the brain's
 emotions), `robot.health` (a HealthResult with `battery: {volts, percent}`), `robot.look` (a
-LookResult: the head joints it chose and whether it clamped) and `robot.mode`. Everything else
+LookResult: the head joints it chose and whether it clamped), `robot.mode` and `robot.sound` (an
+IntentResult, as on the real wire). It also takes `robot.sound` as a notification, because the
+runner's wheee sends it that way; that form is not the real wire's shape. Everything else
 raises "is not something the practice duck does", `robot.relax` and `robot.shutdown` above all, so a
 test catches any client that would send one.
 
@@ -77,8 +79,8 @@ EMOTIONS = [NOD_SKILL, "curious", "excited"]
 
 # What the practice duck answers as a call, and what it takes as a notification. Nothing else.
 CALLS = ("robot.subscribe", "tof.stream", "robot.stop", "robot.do", "robot.skills", "robot.health",
-         "robot.look", "robot.mode")
-NOTIFIES = ("robot.move", "robot.head", "robot.sound")
+         "robot.look", "robot.mode", "robot.sound")
+NOTIFIES = ("robot.move", "robot.head", "robot.sound")   # robot.sound here only for the runner's wheee
 
 # Head joint limits the practice duck clamps a look to, radians.
 HEAD_LIMITS = {"neck_pitch": (-0.6, 0.6), "head_pitch": (-0.6, 0.6), "head_yaw": (-1.2, 1.2), "head_roll": (0.0, 0.0)}
@@ -258,6 +260,9 @@ class PracticeDuck:
             return self.health(now)
         if method == "robot.look":
             return self.look(params)
+        if method == "robot.sound":
+            self.notes.append(f"sounded {params.get('tag')}")
+            return {"accepted": True}
         return {"mode": "walk", "autonomous": False}      # robot.mode
 
     def notify(self, method: str, params: dict[str, Any]) -> bool:
